@@ -1,0 +1,15 @@
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+.footer h2{
+
+    padding: auto;
+}

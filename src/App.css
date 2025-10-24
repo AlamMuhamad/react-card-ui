@@ -1,0 +1,19 @@
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  background-color: transparent;
+}
+
+    
+.hero-section {
+  background: linear-gradient(to bottom right, #eef3ff, #f8f9fa);
+  padding: 80px 40px;
+  min-height: 100vh;
+}
+
+div {
+  border: 0 px solid black;
+}
